@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🌿 Slimora.living
 
-## Getting Started
+**Slimora.living** is a modern health, fitness, and wellness blog platform focused on sharing **honest, research-based health information**, weight loss insights, nutrition tips, and supplement reviews for a global (primarily USA) audience.
 
-First, run the development server:
+Our mission is simple: **real health information, no fake promises**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌱 About Slimora
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Slimora is built for people who want:
+- Sustainable weight loss
+- Better lifestyle & wellness habits
+- Honest supplement and product reviews
+- Science-backed health content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+We believe health transformation comes from **consistency, balance, and informed decisions**, not shortcuts.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🧠 What We Cover
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- 🏃‍♂️ Weight Loss & Metabolism  
+- 🥗 Nutrition & Healthy Diets  
+- 💊 Supplement & Wellness Product Reviews  
+- 🧘 Mental Wellness & Lifestyle  
+- 🔬 Research-based Health Articles  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All content is written for **educational and informational purposes only**.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🚀 Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This website is built using modern web technologies:
+
+- **Next.js (App Router)**
+- **React**
+- **Tailwind CSS**
+- **Server Components**
+- **Dynamic SEO with `generateMetadata`**
+- **DOMPurify for secure HTML rendering**
+- **Vercel (Deployment)**
+
+---
+
+## 📂 Project Structure (Simplified)
+
