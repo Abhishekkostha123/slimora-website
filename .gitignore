@@ -12,7 +12,10 @@
 
 # testing
 /coverage
-
+node_modules
+.next
+.env
+.env.local
 # next.js
 /.next/
 /out/
